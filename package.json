@@ -1,0 +1,25 @@
+{
+  "name": "vici-softphone",
+  "version": "0.1.0",
+  "description": "WebRTC softphone for the VICIdial agent screen",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run test/unit",
+    "test:e2e": "npm run build && node test/e2e/run.mjs"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "jssip": "^3.15.1"
+  },
+  "devDependencies": {
+    "@fontsource/ibm-plex-mono": "^6.0.2",
+    "@fontsource/ibm-plex-sans": "^6.0.2",
+    "playwright": "^1.63.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "type": "module"
+}
