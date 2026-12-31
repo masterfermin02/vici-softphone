@@ -111,3 +111,9 @@ Chrome inside the same iframe VICIdial writes. `node test/e2e/run.mjs pjsip` run
 `src/main.ts` draws the page. Run `npm run build` before committing: `dist/` is part of the repository.
 
 Third-party code in `dist/`: see [THIRD_PARTY.md](THIRD_PARTY.md).
+
+## License
+
+Copyright © 2026 masterfermin02. AGPLv2 (Affero General Public License, version 2 or any later version), the same
+as VICIdial and vici-wind: see [LICENSE](LICENSE). The code and fonts of others bundled in `dist/` keep their own
+licenses (MIT and SIL Open Font License 1.1).
